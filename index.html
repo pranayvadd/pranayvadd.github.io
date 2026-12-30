@@ -5,31 +5,32 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pranay Vaddepalli</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="PhD researcher in embodied AI and swarm robotics at Sheffield Hallam University, building local LLM systems and robots that coordinate and keep learning.">
+<meta name="description" content="PhD researcher in embodied AI and swarm robotics at Sheffield Hallam University, working on robots that coordinate and keep learning, and on language models that help spot signs of fraud.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="floor">
-  <nav class="band" aria-label="Main">
-    <a class="name" href="#top">Pranay Vaddepalli</a>
-    <div class="links">
-      <a href="#work">Work</a>
-      <a href="#publications">Publications</a>
-      <a href="#experience">Experience</a>
-      <a href="#contact">Contact</a>
-    </div>
-  </nav>
+<nav class="band" aria-label="Main">
+  <a class="name" href="#top">Pranay Vaddepalli</a>
+  <div class="links">
+    <a href="#work">Work</a>
+    <a href="#publications">Publications</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header>
   <div class="band hero" id="top">
     <div>
-      <h1>I build robots and AI systems that coordinate, adapt and keep learning.</h1>
+      <h1>I study how robots and AI systems coordinate, adapt and keep learning.</h1>
       <div class="intro">
         <img src="images/pranay-vaddepalli.jpg" width="480" height="480" alt="Pranay Vaddepalli">
-        <p>PhD researcher in embodied AI and swarm robotics at Sheffield Hallam University, and KTP Associate building language-model tools that run on local hardware. I spent six years in banking software before research.</p>
+        <p>PhD researcher in embodied AI and swarm robotics at Sheffield Hallam University, and Knowledge Transfer Partnership (KTP) Associate building AI that helps spot signs of fraud in bank calls. I spent six years in banking software before research.</p>
       </div>
       <p class="actions">
         <a class="button" href="files/Pranay_Vaddepalli_CV.pdf">View CV (PDF)</a>
@@ -37,7 +38,7 @@
       </p>
     </div>
     <figure>
-      <canvas id="swarm" role="img" aria-label="Illustration of ten small robots. Bonds build up between them until most follow one leader, shown in red."></canvas>
+      <canvas id="swarm" role="img" aria-label="Illustration of ten small robots. Bonds build up between them until most follow one leader, shown in blue."></canvas>
       <figcaption>
         <span>Nobody appoints the leader. It emerges as bonds build up. This is a simplified illustration, not my research model.</span>
         <button id="remove" type="button">Remove the leader</button>
@@ -74,8 +75,8 @@
     <div class="projects">
       <article>
         <h3>Finding coercive language in bank calls</h3>
-        <p>A model that flags coercive and manipulative language in call transcripts as a sign of possible fraud. It runs entirely on local hardware, so confidential data stays on controlled machines. I write the Python pipelines and check the output against blind ratings from a domain expert.</p>
-        <p class="tools">Local LLMs, llama.cpp, Python, evaluation</p>
+        <p>A model that flags coercive and manipulative language in call transcripts as a sign of possible fraud. I write the Python pipelines, keep confidential call data on controlled machines, and check the results against blind ratings from a domain expert.</p>
+        <p class="tools">Large language models, Python, expert evaluation</p>
       </article>
       <article>
         <h3>Body language for a companion robot</h3>
@@ -84,13 +85,13 @@
       </article>
       <article>
         <h3>A voice for a restaurant robot</h3>
-        <p>For a 2026 service robotics competition, I built the speech-to-text and text-to-speech nodes for a TurtleBot4, and a language-model agent that takes orders by calling tools.</p>
+        <p>As part of a team in a 2026 service robotics competition, I built the speech-to-text and text-to-speech nodes for a TurtleBot4, and a language-model agent that takes orders by calling tools.</p>
         <p class="tools">ROS2, Whisper, LLM tool calling</p>
       </article>
     </div>
   </section>
 
-  <section class="band tint" id="publications">
+  <section class="band grey" id="publications">
     <h2>Publications and talks</h2>
     <ul class="rows">
       <li><span>2026</span><div><h3>From Environmental Scaffolding to Internalized Beliefs: Resilient Leader-Follower Configurations in Active-Inference Collectives</h3><p>Jimenez Rodriguez A., <strong>Vaddepalli P.</strong> and Albarracin M. 7th International Conference on Active Inference (IWAI 2026), Madrid. Full paper, oral presentation.</p></div></li>
@@ -107,15 +108,16 @@
       <div>
         <h3>Research and applied AI</h3>
         <ul class="roles">
-          <li><strong>KTP Associate, local LLMs</strong><span>Sheffield Hallam University, Oct 2026 to present</span></li>
+          <li><strong>KTP Associate, AI for fraud-risk detection</strong><span>Sheffield Hallam University, Oct 2026 to present</span></li>
           <li><strong>Research Assistant, social robotics</strong><span>Sheffield Hallam University, Aug to Oct 2026</span></li>
           <li><strong>Research Assistant, swarm robotics</strong><span>Sheffield Hallam University, Feb to Jul 2026</span></li>
           <li><strong>Research Assistant, AI teaching module</strong><span>Sheffield Hallam University, Dec 2025 to Feb 2026</span></li>
         </ul>
       </div>
       <div>
-        <h3>Software engineering</h3>
+        <h3>Industry</h3>
         <ul class="roles">
+          <li><strong>Customer Service Advisor</strong><span>Accenture, United Kingdom, 2023 to 2025</span></li>
           <li><strong>Application Developer</strong><span>Fiserv, Pune, 2020 to 2021</span></li>
           <li><strong>Consultant</strong><span>Larsen &amp; Toubro Infotech, 2019 to 2020</span></li>
           <li><strong>Software Engineer</strong><span>Synechron, Bangalore, 2015 to 2019</span></li>
@@ -133,14 +135,14 @@
     <dl class="skills">
       <div><dt>Programming</dt><dd>Python, SQL, C</dd></div>
       <div><dt>Machine learning</dt><dd>PyTorch, TensorFlow, scikit-learn, Hugging Face, reinforcement learning</dd></div>
-      <div><dt>Language models</dt><dd>Local deployment, tool-calling agents, prompt design, evaluation</dd></div>
+      <div><dt>Language models</dt><dd>LLM agents, prompt design, evaluation against expert ratings, speech-to-text</dd></div>
       <div><dt>Robotics</dt><dd>ROS2, Webots, Gazebo, MuJoCo, TurtleBot4</dd></div>
       <div><dt>Engineering</dt><dd>Git, Linux, Docker, GPU servers, Flask</dd></div>
     </dl>
   </section>
 </main>
 
-<footer class="floor" id="contact">
+<footer class="grey" id="contact">
   <div class="band contact">
     <h2>Working on something related? Get in touch.</h2>
     <p>
