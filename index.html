@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pranay Vaddepalli</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="PhD researcher in embodied AI and swarm robotics at Sheffield Hallam University, building local LLM systems and robots that coordinate and keep learning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="floor">
+  <nav class="band" aria-label="Main">
+    <a class="name" href="#top">Pranay Vaddepalli</a>
+    <div class="links">
+      <a href="#work">Work</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+  <div class="band hero" id="top">
+    <div>
+      <h1>I build robots and AI systems that coordinate, adapt and keep learning.</h1>
+      <div class="intro">
+        <img src="images/pranay-vaddepalli.jpg" width="480" height="480" alt="Pranay Vaddepalli">
+        <p>PhD researcher in embodied AI and swarm robotics at Sheffield Hallam University, and KTP Associate building language-model tools that run on local hardware. I spent six years in banking software before research.</p>
+      </div>
+      <p class="actions">
+        <a class="button" href="files/Pranay_Vaddepalli_CV.pdf">View CV (PDF)</a>
+        <a href="mailto:pranay.vaddepalli@gmail.com">Email me</a>
+      </p>
+    </div>
+    <figure>
+      <canvas id="swarm" role="img" aria-label="Illustration of ten small robots. Bonds build up between them until most follow one leader, shown in red."></canvas>
+      <figcaption>
+        <span>Nobody appoints the leader. It emerges as bonds build up. This is a simplified illustration, not my research model.</span>
+        <button id="remove" type="button">Remove the leader</button>
+      </figcaption>
+    </figure>
+  </div>
+</header>
+
+<main id="main">
+  <section class="band" id="work">
+    <h2>Selected work</h2>
+    <article class="lead">
+      <svg class="loop" viewBox="0 0 600 300" role="img" aria-label="A loop between two parts: the group's structure shapes what its members do, and what the members do rebuilds the structure.">
+        <path d="M190 88C250 30 350 30 402 80"/>
+        <path d="M410 212C350 270 250 270 198 220"/>
+        <path class="head" d="M416 94L391 86L409 68Z"/>
+        <path class="head" d="M184 206L209 214L191 232Z"/>
+        <circle cx="130" cy="150" r="88"/>
+        <circle class="members" cx="470" cy="150" r="88"/>
+        <text x="130" y="145">The group's</text>
+        <text x="130" y="171">structure</text>
+        <text x="470" y="145">What its</text>
+        <text x="470" y="171">members do</text>
+        <text class="label" x="300" y="78">shapes</text>
+        <text class="label" x="300" y="234">rebuilds</text>
+      </svg>
+      <div>
+        <h3>How groups build order that nobody designed</h3>
+        <p>A troop can settle on a leader without anyone choosing one. My PhD studies constraint closure and scaffolding: how a group's structure and its members' behaviour can hold each other in place, and how that could help robots keep learning in a changing world.</p>
+        <p>I explore these ideas in simulation and use causal methods to analyse the feedback loops. In June 2026 I visited Ankara University to give a seminar and plan the move to physical Acrome robots.</p>
+        <p class="tools">Python, Webots, multi-agent simulation, causal inference</p>
+      </div>
+    </article>
+    <div class="projects">
+      <article>
+        <h3>Finding coercive language in bank calls</h3>
+        <p>A model that flags coercive and manipulative language in call transcripts as a sign of possible fraud. It runs entirely on local hardware, so confidential data stays on controlled machines. I write the Python pipelines and check the output against blind ratings from a domain expert.</p>
+        <p class="tools">Local LLMs, llama.cpp, Python, evaluation</p>
+      </article>
+      <article>
+        <h3>Body language for a companion robot</h3>
+        <p>Can people read a robot cat's intentions from movement alone? I led day-to-day delivery of its behaviour vocabulary, from MuJoCo prototypes and a live Python demo to tested C code on the robot's behaviour core.</p>
+        <p class="tools">MuJoCo, C, Python, human-robot interaction</p>
+      </article>
+      <article>
+        <h3>A voice for a restaurant robot</h3>
+        <p>For a 2026 service robotics competition, I built the speech-to-text and text-to-speech nodes for a TurtleBot4, and a language-model agent that takes orders by calling tools.</p>
+        <p class="tools">ROS2, Whisper, LLM tool calling</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="band tint" id="publications">
+    <h2>Publications and talks</h2>
+    <ul class="rows">
+      <li><span>2026</span><div><h3>From Environmental Scaffolding to Internalized Beliefs: Resilient Leader-Follower Configurations in Active-Inference Collectives</h3><p>Jimenez Rodriguez A., <strong>Vaddepalli P.</strong> and Albarracin M. 7th International Conference on Active Inference (IWAI 2026), Madrid. Full paper, oral presentation.</p></div></li>
+      <li><span>2026</span><div><h3>Scaffolding and constraint closure in swarm robotics</h3><p>Research seminar, Department of AI and Data Engineering, Ankara University.</p></div></li>
+      <li><span>2025</span><div><h3>Scaffolding Dynamic Leader-Follower Configurations in Swarm Robotics through Simulated Social Interactions</h3><p><strong>Vaddepalli P.</strong> et al. Living Machines 2025, University of Sheffield. Poster.</p></div></li>
+      <li><span>2025</span><div><h3>Adaptive Social Coordination Models for Swarm Robotics</h3><p>UK-RAS Showcase 2025, Nottingham Trent University. Poster.</p></div></li>
+    </ul>
+    <p class="note">Reviewer for AAAI-27 (AISI track), AAMAS 2026 and Living Machines 2025.</p>
+  </section>
+
+  <section class="band" id="experience">
+    <h2>Experience and education</h2>
+    <div class="columns">
+      <div>
+        <h3>Research and applied AI</h3>
+        <ul class="roles">
+          <li><strong>KTP Associate, local LLMs</strong><span>Sheffield Hallam University, Oct 2026 to present</span></li>
+          <li><strong>Research Assistant, social robotics</strong><span>Sheffield Hallam University, Aug to Oct 2026</span></li>
+          <li><strong>Research Assistant, swarm robotics</strong><span>Sheffield Hallam University, Feb to Jul 2026</span></li>
+          <li><strong>Research Assistant, AI teaching module</strong><span>Sheffield Hallam University, Dec 2025 to Feb 2026</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Software engineering</h3>
+        <ul class="roles">
+          <li><strong>Application Developer</strong><span>Fiserv, Pune, 2020 to 2021</span></li>
+          <li><strong>Consultant</strong><span>Larsen &amp; Toubro Infotech, 2019 to 2020</span></li>
+          <li><strong>Software Engineer</strong><span>Synechron, Bangalore, 2015 to 2019</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Education</h3>
+        <ul class="roles">
+          <li><strong>PhD, Computing and Informatics</strong><span>Sheffield Hallam University, 2025 to 2029 (expected)</span></li>
+          <li><strong>MSc Data Science, Merit</strong><span>University of Bath, 2022</span></li>
+          <li><strong>BTech Electronics and Communication Engineering, Distinction</strong><span>JNTU Hyderabad, 2015</span></li>
+        </ul>
+      </div>
+    </div>
+    <dl class="skills">
+      <div><dt>Programming</dt><dd>Python, SQL, C</dd></div>
+      <div><dt>Machine learning</dt><dd>PyTorch, TensorFlow, scikit-learn, Hugging Face, reinforcement learning</dd></div>
+      <div><dt>Language models</dt><dd>Local deployment, tool-calling agents, prompt design, evaluation</dd></div>
+      <div><dt>Robotics</dt><dd>ROS2, Webots, Gazebo, MuJoCo, TurtleBot4</dd></div>
+      <div><dt>Engineering</dt><dd>Git, Linux, Docker, GPU servers, Flask</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer class="floor" id="contact">
+  <div class="band contact">
+    <h2>Working on something related? Get in touch.</h2>
+    <p>
+      <a class="button" href="mailto:pranay.vaddepalli@gmail.com">Email me</a>
+      <a href="https://www.linkedin.com/in/pranay-vadd/">LinkedIn</a>
+      <a href="https://github.com/pranayvadd">GitHub</a>
+      <a href="https://orcid.org/0009-0002-5812-8245">ORCID</a>
+    </p>
+  </div>
+</footer>
+<script src="swarm.js"></script>
+</body>
+</html>
